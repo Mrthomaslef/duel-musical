@@ -3,16 +3,31 @@
   {
    "id": "90",
    "name": "Hits 90-2000",
-   "count": 64
+   "count": 110
   },
   {
    "id": "80",
    "name": "Années 80",
-   "count": 32
+   "count": 48
   },
   {
    "id": "10",
    "name": "Années 2010",
+   "count": 48
+  },
+  {
+   "id": "RAP",
+   "name": "Rap FR",
+   "count": 32
+  },
+  {
+   "id": "TV",
+   "name": "Génériques dessins animés",
+   "count": 32
+  },
+  {
+   "id": "DISCO",
+   "name": "Disco & années 70",
    "count": 32
   }
  ],
@@ -912,6 +927,1224 @@
    "title": "J'aimerais trop",
    "year": 2010,
    "yt": "FiHXBVmmoYw"
+  },
+  {
+   "pack": "90",
+   "artist": "Mariah Carey",
+   "title": "All I Want for Christmas Is You",
+   "year": 1994,
+   "yt": "yXQViqx6GMY"
+  },
+  {
+   "pack": "90",
+   "artist": "Celine Dion",
+   "title": "Pour que tu m'aimes encore",
+   "year": 1995,
+   "yt": "AzaTyxMduH4"
+  },
+  {
+   "pack": "90",
+   "artist": "Jean-Jacques Goldman",
+   "title": "Je te donne",
+   "year": 1985,
+   "yt": "493R05ifNsI"
+  },
+  {
+   "pack": "90",
+   "artist": "Florent Pagny",
+   "title": "Savoir aimer",
+   "year": 1997,
+   "yt": "g-gh2hIRhkc"
+  },
+  {
+   "pack": "90",
+   "artist": "Pascal Obispo",
+   "title": "Lucie",
+   "year": 1996,
+   "yt": "QhStDMuYtDQ"
+  },
+  {
+   "pack": "90",
+   "artist": "Native",
+   "title": "Si la vie demande ça",
+   "year": 1993,
+   "yt": "u4Mrg2kAr3o"
+  },
+  {
+   "pack": "90",
+   "artist": "Patrick Bruel",
+   "title": "Casser la voix",
+   "year": 1989,
+   "yt": "r-951A8fuoU"
+  },
+  {
+   "pack": "90",
+   "artist": "Lorie",
+   "title": "Près de moi",
+   "year": 2001,
+   "yt": "T1rdEgF29FQ"
+  },
+  {
+   "pack": "90",
+   "artist": "Jenifer",
+   "title": "J'attends l'amour",
+   "year": 2002,
+   "yt": "ufqbtwBSEis"
+  },
+  {
+   "pack": "90",
+   "artist": "Nolwenn Leroy",
+   "title": "Cassé",
+   "year": 2003,
+   "yt": "5UGaerggjdY"
+  },
+  {
+   "pack": "90",
+   "artist": "Corneille",
+   "title": "Parce qu'on vient de loin",
+   "year": 2003,
+   "yt": "9KmZinR1rdg"
+  },
+  {
+   "pack": "90",
+   "artist": "Calogero",
+   "title": "En apesanteur",
+   "year": 2002,
+   "yt": "jasIqn8IifQ"
+  },
+  {
+   "pack": "90",
+   "artist": "Kyo",
+   "title": "Le chemin",
+   "year": 2003,
+   "yt": "CLuOd8xMRRo"
+  },
+  {
+   "pack": "90",
+   "artist": "Saïan Supa Crew",
+   "title": "Angela",
+   "year": 1999,
+   "yt": "R57sev9j6SQ"
+  },
+  {
+   "pack": "90",
+   "artist": "113",
+   "title": "Tonton du bled",
+   "year": 1999,
+   "yt": "bxi67akqWN0"
+  },
+  {
+   "pack": "90",
+   "artist": "Magic System",
+   "title": "Premier gaou",
+   "year": 2002,
+   "yt": "RJMpeYwifEU"
+  },
+  {
+   "pack": "90",
+   "artist": "Tiken Jah Fakoly",
+   "title": "Plus rien ne m'étonne",
+   "year": 2004,
+   "yt": "bGZqtAohIPA"
+  },
+  {
+   "pack": "90",
+   "artist": "Les Rita Mitsouko",
+   "title": "Le petit train",
+   "year": 1988,
+   "yt": "Pn5X4_JCJgg"
+  },
+  {
+   "pack": "90",
+   "artist": "Mylène Farmer",
+   "title": "XXL",
+   "year": 1995,
+   "yt": "kYRZxaC6psk"
+  },
+  {
+   "pack": "90",
+   "artist": "Kate Ryan",
+   "title": "Désenchantée",
+   "year": 2002,
+   "yt": "tmPws7eXcVk"
+  },
+  {
+   "pack": "90",
+   "artist": "Darude",
+   "title": "Sandstorm",
+   "year": 1999,
+   "yt": "erb4n8PW2qw"
+  },
+  {
+   "pack": "90",
+   "artist": "ATB",
+   "title": "9 PM (Till I Come)",
+   "year": 1999,
+   "yt": "QFGMQZyvnmY"
+  },
+  {
+   "pack": "90",
+   "artist": "Alice Deejay",
+   "title": "Better Off Alone",
+   "year": 1999,
+   "yt": "Lgs9QUtWc3M"
+  },
+  {
+   "pack": "90",
+   "artist": "Scooter",
+   "title": "How Much Is the Fish?",
+   "year": 1998,
+   "yt": "teW0KULIir0"
+  },
+  {
+   "pack": "90",
+   "artist": "DJ Bobo",
+   "title": "Chihuahua",
+   "year": 2002,
+   "yt": "y654TxcRuL0"
+  },
+  {
+   "pack": "90",
+   "artist": "Crazy Frog",
+   "title": "Axel F",
+   "year": 2005,
+   "yt": "k85mRPqvMbE"
+  },
+  {
+   "pack": "90",
+   "artist": "Gorillaz",
+   "title": "Feel Good Inc.",
+   "year": 2005,
+   "yt": "HyHNuVaZJ-k"
+  },
+  {
+   "pack": "90",
+   "artist": "Shaggy",
+   "title": "It Wasn't Me",
+   "year": 2000,
+   "yt": "2g5Hz17C4is"
+  },
+  {
+   "pack": "90",
+   "artist": "Will Smith",
+   "title": "Men in Black",
+   "year": 1997,
+   "yt": "fiBLgEx6svA"
+  },
+  {
+   "pack": "90",
+   "artist": "TLC",
+   "title": "No Scrubs",
+   "year": 1999,
+   "yt": "FrLequ6dUdM"
+  },
+  {
+   "pack": "90",
+   "artist": "Christina Aguilera",
+   "title": "Genie in a Bottle",
+   "year": 1999,
+   "yt": "kIDWgqDBNXA"
+  },
+  {
+   "pack": "90",
+   "artist": "NSYNC",
+   "title": "Bye Bye Bye",
+   "year": 2000,
+   "yt": "Eo-KmOd3i7s"
+  },
+  {
+   "pack": "90",
+   "artist": "Blink-182",
+   "title": "All the Small Things",
+   "year": 1999,
+   "yt": "9Ht5RZpzPqw"
+  },
+  {
+   "pack": "90",
+   "artist": "The Offspring",
+   "title": "Pretty Fly (for a White Guy)",
+   "year": 1998,
+   "yt": "QtTR-_Klcq8"
+  },
+  {
+   "pack": "90",
+   "artist": "Red Hot Chili Peppers",
+   "title": "Californication",
+   "year": 1999,
+   "yt": "YlUKcNNmywk"
+  },
+  {
+   "pack": "90",
+   "artist": "Nirvana",
+   "title": "Smells Like Teen Spirit",
+   "year": 1991,
+   "yt": "hTWKbfoikeg"
+  },
+  {
+   "pack": "90",
+   "artist": "No Doubt",
+   "title": "Don't Speak",
+   "year": 1996,
+   "yt": "TR3Vdo5etCQ"
+  },
+  {
+   "pack": "90",
+   "artist": "Alanis Morissette",
+   "title": "Ironic",
+   "year": 1995,
+   "yt": "Jne9t8sHpUc"
+  },
+  {
+   "pack": "90",
+   "artist": "Robbie Williams",
+   "title": "Angels",
+   "year": 1997,
+   "yt": "luwAMFcc2f8"
+  },
+  {
+   "pack": "90",
+   "artist": "Kylie Minogue",
+   "title": "Can't Get You Out of My Head",
+   "year": 2001,
+   "yt": "c18441Eh_WE"
+  },
+  {
+   "pack": "90",
+   "artist": "Gwen Stefani",
+   "title": "Hollaback Girl",
+   "year": 2005,
+   "yt": "Kgjkth6BRRY"
+  },
+  {
+   "pack": "90",
+   "artist": "Usher",
+   "title": "Yeah!",
+   "year": 2004,
+   "yt": "GxBSyx85Kp8"
+  },
+  {
+   "pack": "90",
+   "artist": "Nelly",
+   "title": "Hot in Herre",
+   "year": 2002,
+   "yt": "GeZZr_p6vB8"
+  },
+  {
+   "pack": "90",
+   "artist": "Bomfunk MC's",
+   "title": "Freestyler",
+   "year": 1999,
+   "yt": "ymNFyxvIdaM"
+  },
+  {
+   "pack": "90",
+   "artist": "Moby",
+   "title": "Why Does My Heart Feel So Bad",
+   "year": 1999,
+   "yt": "qT6XCvDUUsU"
+  },
+  {
+   "pack": "90",
+   "artist": "Robert Miles",
+   "title": "Children",
+   "year": 1995,
+   "yt": "kc7X3q27b34"
+  },
+  {
+   "pack": "80",
+   "artist": "Michael Jackson",
+   "title": "Thriller",
+   "year": 1982,
+   "yt": "sOnqjkJTMaA"
+  },
+  {
+   "pack": "80",
+   "artist": "Prince",
+   "title": "Purple Rain",
+   "year": 1984,
+   "yt": "TvnYmWpD_T8"
+  },
+  {
+   "pack": "80",
+   "artist": "Madonna",
+   "title": "Like a Virgin",
+   "year": 1984,
+   "yt": "s__rX_WL100"
+  },
+  {
+   "pack": "80",
+   "artist": "Queen",
+   "title": "Radio Ga Ga",
+   "year": 1984,
+   "yt": "azdwsXLmrHE"
+  },
+  {
+   "pack": "80",
+   "artist": "Duran Duran",
+   "title": "Hungry Like the Wolf",
+   "year": 1982,
+   "yt": "oJL-lCzEXgI"
+  },
+  {
+   "pack": "80",
+   "artist": "Culture Club",
+   "title": "Karma Chameleon",
+   "year": 1983,
+   "yt": "JmcA9LIIXWw"
+  },
+  {
+   "pack": "80",
+   "artist": "Lionel Richie",
+   "title": "All Night Long",
+   "year": 1983,
+   "yt": "nqAvFx3NxUM"
+  },
+  {
+   "pack": "80",
+   "artist": "Irene Cara",
+   "title": "Flashdance... What a Feeling",
+   "year": 1983,
+   "yt": "ILWSp0m9G2U"
+  },
+  {
+   "pack": "80",
+   "artist": "Starship",
+   "title": "We Built This City",
+   "year": 1985,
+   "yt": "K1b8AhIsSYQ"
+  },
+  {
+   "pack": "80",
+   "artist": "Rita Mitsouko",
+   "title": "Marcia Baïla",
+   "year": 1984,
+   "yt": "1zWlnzFXcKY"
+  },
+  {
+   "pack": "80",
+   "artist": "Jeanne Mas",
+   "title": "En rouge et noir",
+   "year": 1986,
+   "yt": "OplDIhyp31Y"
+  },
+  {
+   "pack": "80",
+   "artist": "Téléphone",
+   "title": "Un autre monde",
+   "year": 1984,
+   "yt": "xqnZPHo6qx4"
+  },
+  {
+   "pack": "80",
+   "artist": "Renaud",
+   "title": "Mistral gagnant",
+   "year": 1985,
+   "yt": "_YqzuE-5RE8"
+  },
+  {
+   "pack": "80",
+   "artist": "Gilbert Montagné",
+   "title": "On va s'aimer",
+   "year": 1983,
+   "yt": "5H4mIbpFYOc"
+  },
+  {
+   "pack": "80",
+   "artist": "Peter et Sloane",
+   "title": "Besoin de rien, envie de toi",
+   "year": 1984,
+   "yt": "iM5kViPwQEo"
+  },
+  {
+   "pack": "80",
+   "artist": "Début de Soirée",
+   "title": "Nuit de folie",
+   "year": 1988,
+   "yt": "yTzyJ7kDLL4"
+  },
+  {
+   "pack": "10",
+   "artist": "Imagine Dragons",
+   "title": "Believer",
+   "year": 2017,
+   "yt": "7wtfhZwyrcc"
+  },
+  {
+   "pack": "10",
+   "artist": "Dua Lipa",
+   "title": "Don't Start Now",
+   "year": 2019,
+   "yt": "oygrmJFKYZY"
+  },
+  {
+   "pack": "10",
+   "artist": "Billie Eilish",
+   "title": "bad guy",
+   "year": 2019,
+   "yt": "DyDfgMOUjCI"
+  },
+  {
+   "pack": "10",
+   "artist": "Major Lazer",
+   "title": "Lean On",
+   "year": 2015,
+   "yt": "YqeW9_5kURI"
+  },
+  {
+   "pack": "10",
+   "artist": "OMI",
+   "title": "Cheerleader",
+   "year": 2014,
+   "yt": "jGflUbPQfW8"
+  },
+  {
+   "pack": "10",
+   "artist": "Clean Bandit",
+   "title": "Rather Be",
+   "year": 2014,
+   "yt": "m-M1AtrxztU"
+  },
+  {
+   "pack": "10",
+   "artist": "Rihanna",
+   "title": "We Found Love",
+   "year": 2011,
+   "yt": "tg00YEETFzg"
+  },
+  {
+   "pack": "10",
+   "artist": "Maroon 5",
+   "title": "Moves Like Jagger",
+   "year": 2011,
+   "yt": "iEPTlhBmwRg"
+  },
+  {
+   "pack": "10",
+   "artist": "Lorde",
+   "title": "Royals",
+   "year": 2013,
+   "yt": "LFasFq4GJYM"
+  },
+  {
+   "pack": "10",
+   "artist": "Sia",
+   "title": "Chandelier",
+   "year": 2014,
+   "yt": "2vjPBrBU-TM"
+  },
+  {
+   "pack": "10",
+   "artist": "Soprano",
+   "title": "Cosmo",
+   "year": 2016,
+   "yt": "3-IUHJdiE5Q"
+  },
+  {
+   "pack": "10",
+   "artist": "Vitaa & Slimane",
+   "title": "Ça va ça vient",
+   "year": 2019,
+   "yt": "Wz86pFtHZqI"
+  },
+  {
+   "pack": "10",
+   "artist": "Bigflo & Oli",
+   "title": "Dommage",
+   "year": 2017,
+   "yt": "8AF-Sm8d8yk"
+  },
+  {
+   "pack": "10",
+   "artist": "Orelsan",
+   "title": "Basique",
+   "year": 2017,
+   "yt": "2bjk26RwjyU"
+  },
+  {
+   "pack": "10",
+   "artist": "Lomepal",
+   "title": "Trop beau",
+   "year": 2018,
+   "yt": "Bkm03KcnKHE"
+  },
+  {
+   "pack": "10",
+   "artist": "Clara Luciani",
+   "title": "La grenade",
+   "year": 2018,
+   "yt": "85m-Qgo9_nE"
+  },
+  {
+   "pack": "RAP",
+   "artist": "IAM",
+   "title": "Petit frère",
+   "year": 1997,
+   "yt": "INuD2D7R8bk"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Suprême NTM",
+   "title": "That's My People",
+   "year": 1998,
+   "yt": "zKFqbyDR6M4"
+  },
+  {
+   "pack": "RAP",
+   "artist": "MC Solaar",
+   "title": "Caroline",
+   "year": 1991,
+   "yt": "5_OZuEwqpbo"
+  },
+  {
+   "pack": "RAP",
+   "artist": "MC Solaar",
+   "title": "Bouge de là",
+   "year": 1991,
+   "yt": "MNYsmMDZfiA"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Doc Gynéco",
+   "title": "Né ici",
+   "year": 1996,
+   "yt": "dHhsqQ44lT8"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Ärsenik",
+   "title": "Boxe avec les mots",
+   "year": 1998,
+   "yt": "V_6KlvS992Q"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Booba",
+   "title": "Ouest Side",
+   "year": 2006,
+   "yt": "mr29uniK7DE"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Rohff",
+   "title": "Qui est l'exemple ?",
+   "year": 2001,
+   "yt": "KNIXqAnk8G4"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Sniper",
+   "title": "Gravé dans la roche",
+   "year": 2003,
+   "yt": "ieE7sJehE2I"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Diam's",
+   "title": "La boulette",
+   "year": 2006,
+   "yt": "OC2R5fvJsxo"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Kery James",
+   "title": "Banlieusards",
+   "year": 2008,
+   "yt": "HL7vMd1BcKk"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Oxmo Puccino",
+   "title": "J'ai mal au mic",
+   "year": 1998,
+   "yt": "KXq1ji3KZNs"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Fonky Family",
+   "title": "Art de rue",
+   "year": 2001,
+   "yt": "NKgSBH3yu1g"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Mafia K'1 Fry",
+   "title": "Pour ceux",
+   "year": 2003,
+   "yt": "QzoBB9NO9Dc"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Sexion d'Assaut",
+   "title": "Désolé",
+   "year": 2010,
+   "yt": "NLAbYWKwrfk"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Orelsan",
+   "title": "La terre est ronde",
+   "year": 2011,
+   "yt": "oGdhZyS2ozo"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Booba",
+   "title": "DKR",
+   "year": 2016,
+   "yt": "Stet_4bnclk"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Nekfeu",
+   "title": "On verra",
+   "year": 2015,
+   "yt": "YltjliK0ZeA"
+  },
+  {
+   "pack": "RAP",
+   "artist": "PNL",
+   "title": "Le monde ou rien",
+   "year": 2015,
+   "yt": "umF1kfVujhM"
+  },
+  {
+   "pack": "RAP",
+   "artist": "SCH",
+   "title": "A7",
+   "year": 2015,
+   "yt": "httfJoffl9E"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Ninho",
+   "title": "Goutte d'eau",
+   "year": 2019,
+   "yt": "0uLp-tejcSo"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Damso",
+   "title": "Macarena",
+   "year": 2017,
+   "yt": "GGhKPm18E48"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Niska",
+   "title": "Réseaux",
+   "year": 2017,
+   "yt": "tul6zYBp9tA"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Lacrim",
+   "title": "Oh bah oui",
+   "year": 2015,
+   "yt": "UMNtZBTXbmQ"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Jul",
+   "title": "On m'appelle l'ovni",
+   "year": 2016,
+   "yt": "qWpBduQKTMY"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Soprano",
+   "title": "Le diable ne s'habille plus en Prada",
+   "year": 2014,
+   "yt": "7AQYa_Lcc3k"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Kaaris",
+   "title": "Zoo",
+   "year": 2013,
+   "yt": "xX4Pxiwti4E"
+  },
+  {
+   "pack": "RAP",
+   "artist": "MHD",
+   "title": "Afro Trap Part. 3 (Champions League)",
+   "year": 2016,
+   "yt": "zi1D0MKWHU0"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Gradur",
+   "title": "Sheguey 12",
+   "year": 2015,
+   "yt": "283rflCSu0g"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Alonzo",
+   "title": "Binta",
+   "year": 2014,
+   "yt": "u02dukVZtaU"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Soolking",
+   "title": "Liberté",
+   "year": 2019,
+   "yt": "CTAH-AqYm48"
+  },
+  {
+   "pack": "RAP",
+   "artist": "Lefa",
+   "title": "Paradise",
+   "year": 2019,
+   "yt": "mnUWGtCokbc"
+  },
+  {
+   "pack": "TV",
+   "artist": "Bernard Minet",
+   "title": "Les Chevaliers du Zodiaque",
+   "year": 1988,
+   "yt": "234a0963oVw"
+  },
+  {
+   "pack": "TV",
+   "artist": "Bernard Minet",
+   "title": "Dragon Ball Z",
+   "year": 1990,
+   "yt": "a6ng4aYRhX4"
+  },
+  {
+   "pack": "TV",
+   "artist": "Bernard Minet",
+   "title": "Bioman",
+   "year": 1989,
+   "yt": "rbg-InH7EGo"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Olive et Tom",
+   "year": 1988,
+   "yt": "FS1zU335Amg"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Pokémon (Attrapez-les tous)",
+   "year": 1999,
+   "yt": "rODOhf53Rpo"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Les Razmoket",
+   "year": 1997,
+   "yt": "3Hbi9ajKOy8"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Inspecteur Gadget",
+   "year": 1983,
+   "yt": "i0mlC026Wwk"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Il était une fois la vie",
+   "year": 1987,
+   "yt": "kNnpHAszq64"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Ulysse 31",
+   "year": 1981,
+   "yt": "-qc-MYdYP4Q"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Les Mystérieuses Cités d'Or",
+   "year": 1983,
+   "yt": "uRgyvYXLDx4"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Albator",
+   "year": 1980,
+   "yt": "ROXpxDtKv7o"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Goldorak",
+   "year": 1978,
+   "yt": "4wVZp158lDY"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Capitaine Flam",
+   "year": 1981,
+   "yt": "_ciu7z4ELHE"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Jeanne et Serge",
+   "year": 1987,
+   "yt": "jwfSO0Nbrnk"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Nicky Larson",
+   "year": 1990,
+   "yt": "EV_aHdpj23g"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Ken le survivant",
+   "year": 1988,
+   "yt": "WpLov0xYnqk"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Sailor Moon",
+   "year": 1993,
+   "yt": "EFSt0B5SoBw"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Les Simpson",
+   "year": 1990,
+   "yt": "TRt6ulIktb0"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Digimon",
+   "year": 1999,
+   "yt": "a5c_YLOBxEs"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Yu-Gi-Oh!",
+   "year": 2001,
+   "yt": "puObZPagWUU"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Totally Spies",
+   "year": 2001,
+   "yt": "U6lvy7ZFZ5M"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Code Lyoko",
+   "year": 2003,
+   "yt": "fJIKatjB00U"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Les Minikeums",
+   "year": 1993,
+   "yt": "bPUrxrw1fUw"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Hé Arnold !",
+   "year": 1998,
+   "yt": "vi1kJ6UBj5c"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Bob l'éponge",
+   "year": 2000,
+   "yt": "0wGq5gpkBC0"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Les Tortues Ninja",
+   "year": 1988,
+   "yt": "MJ9rbA3S7IY"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Dragon Ball",
+   "year": 1988,
+   "yt": "usb0Gxh6QRo"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Babar",
+   "year": 1989,
+   "yt": "NmIqWvPvt0o"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Il était une fois l'homme",
+   "year": 1978,
+   "yt": "igSecV-wUj4"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Wingman",
+   "year": 1987,
+   "yt": "MAWMoI_wrVM"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Signé Cat's Eyes",
+   "year": 1986,
+   "yt": "pkYVHFKR9vU"
+  },
+  {
+   "pack": "TV",
+   "artist": "Générique TV",
+   "title": "Beyblade",
+   "year": 2002,
+   "yt": "fL5euQ2_ndI"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "ABBA",
+   "title": "Dancing Queen",
+   "year": 1976,
+   "yt": "xFrGuyw1V8s"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Bee Gees",
+   "title": "Stayin' Alive",
+   "year": 1977,
+   "yt": "fNFzfwLM72c"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Gloria Gaynor",
+   "title": "I Will Survive",
+   "year": 1978,
+   "yt": "6dYWe1c3OyU"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Village People",
+   "title": "Y.M.C.A.",
+   "year": 1978,
+   "yt": "CS9OO0S5w2k"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Boney M.",
+   "title": "Rasputin",
+   "year": 1978,
+   "yt": "16y1AkoZkmQ"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Boney M.",
+   "title": "Daddy Cool",
+   "year": 1976,
+   "yt": "FYGTT7YhywA"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Earth, Wind & Fire",
+   "title": "September",
+   "year": 1978,
+   "yt": "Gs069dndIYk"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Donna Summer",
+   "title": "Hot Stuff",
+   "year": 1979,
+   "yt": "KhcaPNuaJNU"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Chic",
+   "title": "Le Freak",
+   "year": 1978,
+   "yt": "aXgSHL7efKg"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Sister Sledge",
+   "title": "We Are Family",
+   "year": 1979,
+   "yt": "uyGY2NfYpeE"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Kool & the Gang",
+   "title": "Celebration",
+   "year": 1980,
+   "yt": "3GwjfUFyY6M"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Michael Jackson",
+   "title": "Don't Stop 'Til You Get Enough",
+   "year": 1979,
+   "yt": "yURRmWtbTbo"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Claude François",
+   "title": "Alexandrie Alexandra",
+   "year": 1977,
+   "yt": "kt3r3KdGQ90"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Claude François",
+   "title": "Magnolias for Ever",
+   "year": 1977,
+   "yt": "ZOFrDNoLWIc"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Dalida",
+   "title": "Laissez-moi danser",
+   "year": 1979,
+   "yt": "S80hu1LO-04"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Sheila",
+   "title": "Spacer",
+   "year": 1979,
+   "yt": "8rwaIeMDLxI"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Patrick Juvet",
+   "title": "Où sont les femmes ?",
+   "year": 1977,
+   "yt": "s2LYd02skrY"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Patrick Juvet",
+   "title": "I Love America",
+   "year": 1978,
+   "yt": "CNnTfRs7XP8"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Cerrone",
+   "title": "Supernature",
+   "year": 1977,
+   "yt": "cJ5V3OZdIZM"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Ottawan",
+   "title": "D.I.S.C.O.",
+   "year": 1979,
+   "yt": "mJpymZpk-t8"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Ottawan",
+   "title": "T'es OK",
+   "year": 1980,
+   "yt": "xUZqm-1bGL0"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Michel Sardou",
+   "title": "En chantant",
+   "year": 1978,
+   "yt": "CHp4Z8xZpsM"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Joe Dassin",
+   "title": "L'été indien",
+   "year": 1975,
+   "yt": "tQb4eWCAq8c"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Queen",
+   "title": "Don't Stop Me Now",
+   "year": 1978,
+   "yt": "MHi9mKq0slA"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "ABBA",
+   "title": "Gimme! Gimme! Gimme!",
+   "year": 1979,
+   "yt": "XEjLoHdbVeE"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Diana Ross",
+   "title": "Upside Down",
+   "year": 1980,
+   "yt": "Po0BbGMSX4g"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "KC and the Sunshine Band",
+   "title": "That's the Way (I Like It)",
+   "year": 1975,
+   "yt": "O0_H3F84Yjk"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Anita Ward",
+   "title": "Ring My Bell",
+   "year": 1979,
+   "yt": "Dp11DjaUc5A"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "The Jacksons",
+   "title": "Can You Feel It",
+   "year": 1980,
+   "yt": "lrKZNqIR2U0"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Plastic Bertrand",
+   "title": "Ça plane pour moi",
+   "year": 1977,
+   "yt": "Ln31raI2ezY"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Cheryl Lynn",
+   "title": "Got to Be Real",
+   "year": 1978,
+   "yt": "fI569nw0YUQ"
+  },
+  {
+   "pack": "DISCO",
+   "artist": "Lipps Inc.",
+   "title": "Funkytown",
+   "year": 1979,
+   "yt": "uhzy7JaU2Zc"
   }
  ]
 }
