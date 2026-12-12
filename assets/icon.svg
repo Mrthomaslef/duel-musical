@@ -1,4 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#9333ea"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="26" font-weight="600" fill="#ffffff">DM</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a1170"/><stop offset="1" stop-color="#14051f"/></linearGradient>
+  <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6aa8"/><stop offset="1" stop-color="#d81b6a"/></linearGradient>
+  <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6be3ff"/><stop offset="1" stop-color="#0a8fc0"/></linearGradient>
+ </defs>
+ <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+ <circle cx="256" cy="256" r="200" fill="none" stroke="#ffffff10" stroke-width="30"/>
+ <!-- micro gauche -->
+ <g transform="rotate(-28 170 290)">
+  <rect x="150" y="250" width="40" height="170" rx="18" fill="#2a2a38"/>
+  <circle cx="170" cy="210" r="62" fill="url(#l)"/>
+  <path d="M120 200h100M118 222h104M128 180h84" stroke="#ffffff55" stroke-width="7"/>
+ </g>
+ <!-- micro droit -->
+ <g transform="rotate(28 342 290)">
+  <rect x="322" y="250" width="40" height="170" rx="18" fill="#2a2a38"/>
+  <circle cx="342" cy="210" r="62" fill="url(#r)"/>
+  <path d="M292 200h100M290 222h104M300 180h84" stroke="#ffffff55" stroke-width="7"/>
+ </g>
+ <!-- éclair VS -->
+ <path d="M272 120 L222 262 H258 L236 392 L300 232 H264 Z" fill="#ffd23f" stroke="#14051f" stroke-width="10" stroke-linejoin="round"/>
+ <!-- notes -->
+ <g fill="#ffd23f"><circle cx="96" cy="118" r="16"/><rect x="108" y="64" width="7" height="56"/><circle cx="420" cy="112" r="16"/><rect x="432" y="58" width="7" height="56"/></g>
 </svg>

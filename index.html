@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Duel Musical — Soirée Tubes</title>
+<meta name="theme-color" content="#14051f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Duel Musical">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<style>
+:root{--bg:#14051f;--card:#22103a;--line:#3b2160;--txt:#fbf6ff;--mut:#b9a6d3;--a:#ff3d8b;--b:#29d3ff;--gold:#ffd23f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;overscroll-behavior-y:contain;touch-action:manipulation}
+body{min-height:100dvh;background:radial-gradient(ellipse at 15% 0%,#4a1170 0%,transparent 55%),radial-gradient(ellipse at 90% 100%,#0b3b63 0%,transparent 55%),var(--bg);background-attachment:fixed}
+button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulation}
+.wrap{max-width:1200px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 14px) 16px calc(env(safe-area-inset-bottom) + 24px)}
+header{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+header img{width:40px;height:40px;border-radius:10px}
+header h1{font-size:22px;margin:0;letter-spacing:.5px}
+header .sp{flex:1}
+.icon-btn{background:#ffffff14;border:1px solid #ffffff22;border-radius:12px;padding:9px 12px;font-size:15px}
+.hidden{display:none!important}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:1.5px;color:var(--mut);margin:22px 0 10px}
+.hero{text-align:center;padding:18px 6px 4px}
+.hero .big{font-size:clamp(30px,7vw,56px);font-weight:900;line-height:1.05;background:linear-gradient(90deg,var(--a),var(--gold),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);margin:10px auto 0;max-width:560px;font-size:16px;line-height:1.4}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 16px;font-size:16px;font-weight:600}
+.chip small{display:block;color:var(--mut);font-weight:400;font-size:12px;margin-top:2px}
+.chip.on{border-color:var(--gold);background:#3a1f00;box-shadow:0 0 0 3px #ffd23f33}
+.chip:disabled{opacity:.35}
+.go{display:block;width:100%;margin-top:26px;padding:18px;border-radius:18px;font-size:21px;font-weight:800;background:linear-gradient(90deg,var(--a),#a43dff);box-shadow:0 10px 30px #ff3d8b55}
+.resume{display:block;width:100%;margin-top:12px;padding:14px;border-radius:16px;font-size:17px;font-weight:700;background:#ffffff14;border:1px solid #ffffff2a}
+/* duel */
+.status{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.round{font-size:clamp(20px,3.6vw,34px);font-weight:900}
+.round small{display:block;font-size:13px;font-weight:500;color:var(--mut);letter-spacing:1px;text-transform:uppercase}
+.bar{height:6px;background:#ffffff14;border-radius:4px;overflow:hidden;margin-bottom:16px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--b));transition:width .3s}
+.arena{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:stretch}
+.vs{align-self:center;font-size:clamp(26px,4vw,44px);font-weight:900;color:var(--gold);text-shadow:0 0 20px #ffd23f88}
+.song{background:var(--card);border:3px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s;min-width:0}
+.song.A{border-color:#ff3d8b77}.song.B{border-color:#29d3ff77}
+.song.win{transform:scale(1.03);border-color:var(--gold)!important;box-shadow:0 0 40px #ffd23f66}
+.song.lose{opacity:.3;transform:scale(.96)}
+.thumb{position:relative;aspect-ratio:16/9;background:#000 center/cover no-repeat}
+.thumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.thumb .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(transparent 40%,#0009)}
+.thumb .play span{width:68px;height:68px;border-radius:50%;background:#ff0033e6;display:flex;align-items:center;justify-content:center;font-size:28px;padding-left:5px;box-shadow:0 6px 20px #0008}
+.meta{padding:12px 14px 4px;min-width:0}
+.meta .t{font-size:clamp(18px,2.6vw,28px);font-weight:800;line-height:1.15;overflow-wrap:anywhere}
+.meta .ar{font-size:clamp(15px,2vw,20px);color:var(--mut);margin-top:3px;overflow-wrap:anywhere}
+.meta .y{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;padding:2px 9px;border-radius:20px;background:#ffffff14}
+.acts{display:flex;gap:8px;padding:10px 12px 12px;margin-top:auto}
+.acts a,.acts button{flex:1;text-align:center;text-decoration:none;border-radius:14px;padding:12px 8px;font-weight:700;font-size:15px;background:#ffffff12;border:1px solid #ffffff22;color:var(--txt)}
+.vote{display:block;margin:0 12px 12px;padding:16px;border-radius:16px;font-size:19px;font-weight:900}
+.A .vote{background:var(--a)}.B .vote{background:#0aa5d6}
+.tools{display:flex;justify-content:center;gap:10px;margin-top:16px;flex-wrap:wrap}
+/* result */
+.champ{text-align:center;padding:10px 0}
+.champ .crown{font-size:60px}
+.champ .card{max-width:620px;margin:10px auto;background:var(--card);border:3px solid var(--gold);border-radius:24px;overflow:hidden;box-shadow:0 0 60px #ffd23f55}
+.podium{display:grid;gap:8px;max-width:620px;margin:0 auto}
+.row{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 10px;text-decoration:none;color:var(--txt);min-width:0}
+.row img{width:72px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none}
+.row .tx{min-width:0;flex:1}.row .tx b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.row .tx span{color:var(--mut);font-size:13px}
+.row .rk{font-weight:900;color:var(--gold);width:44px;text-align:center;flex:none;font-size:14px}
+.hist{max-width:620px;margin:0 auto;display:grid;gap:6px;font-size:14px}
+.hist div{background:#ffffff0a;border-radius:10px;padding:8px 10px;overflow-wrap:anywhere}.hist b{color:var(--gold)}
+/* modal */
+.modal{position:fixed;inset:0;background:#000b;display:flex;align-items:center;justify-content:center;padding:18px;z-index:50}
+.modal .box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;max-width:520px;width:100%;max-height:85dvh;overflow:auto;line-height:1.5}
+.modal h3{margin:0 0 8px}.modal li{margin-bottom:8px}
+#ptr{position:fixed;top:0;left:50%;transform:translate(-50%,-60px);background:var(--card);border:1px solid var(--line);border-radius:30px;padding:8px 16px;font-size:14px;z-index:60;transition:transform .2s}
+.confetti{position:fixed;top:-20px;width:10px;height:16px;z-index:40;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+@media (max-width:760px) and (orientation:portrait){
+ .arena{grid-template-columns:1fr;gap:8px}
+ .vs{justify-self:center;font-size:26px;margin:-4px 0}
+ .song{flex-direction:row;flex-wrap:wrap}
+ .thumb{width:44%;aspect-ratio:16/10}
+ .meta{width:56%;padding:8px 10px}
+ .acts{width:100%;padding:0 10px 8px}
+ .vote{width:calc(100% - 20px);margin:0 10px 10px;padding:13px}
+ .thumb .play span{width:46px;height:46px;font-size:20px}
+}
+</style>
+</head>
+<body>
+<div id="ptr">↻ Relâcher pour actualiser</div>
+<div class="wrap">
+ <header>
+  <img src="assets/icon.svg" alt="">
+  <h1>Duel Musical</h1>
+  <div class="sp"></div>
+  <button class="icon-btn" id="btnCast" title="Caster sur la TV">📺 Caster</button>
+  <button class="icon-btn hidden" id="btnHome" title="Accueil">🏠</button>
+ </header>
+
+ <!-- ACCUEIL -->
+ <section id="vHome">
+  <div class="hero">
+   <div class="big">Le tournoi des tubes</div>
+   <p>Deux tubes s'affrontent, on lance le clip, on débat… et on n'en garde qu'un ! Jusqu'au grand vainqueur de la soirée.</p>
+  </div>
+  <h2>Thème</h2>
+  <div class="chips" id="packs"></div>
+  <h2>Nombre de tubes</h2>
+  <div class="chips" id="sizes"></div>
+  <h2>Lecture des clips</h2>
+  <div class="chips" id="playModes">
+   <button class="chip on" data-m="inline">▶ Dans la page<small>idéal en recopie d'écran AirPlay</small></button>
+   <button class="chip" data-m="app">📱 Appli YouTube<small>pour caster vers Chromecast / TV</small></button>
+  </div>
+  <button class="go" id="btnStart">🎤 Lancer le tournoi</button>
+  <button class="resume hidden" id="btnResume">⏯ Reprendre le tournoi en cours</button>
+ </section>
+
+ <!-- DUEL -->
+ <section id="vDuel" class="hidden">
+  <div class="status">
+   <div class="round" id="roundName"></div>
+   <div class="round" style="text-align:right" id="matchNo"></div>
+  </div>
+  <div class="bar"><i id="prog"></i></div>
+  <div class="arena" id="arena"></div>
+  <div class="tools">
+   <button class="icon-btn" id="btnUndo">↶ Annuler le dernier vote</button>
+   <button class="icon-btn" id="btnRandom">🎲 Pile ou face</button>
+  </div>
+ </section>
+
+ <!-- RESULTAT -->
+ <section id="vEnd" class="hidden">
+  <div class="champ" id="champ"></div>
+  <h2 style="text-align:center">Le podium</h2>
+  <div class="podium" id="podium"></div>
+  <div class="tools">
+   <button class="icon-btn" id="btnShare">📤 Partager le classement</button>
+   <button class="icon-btn" id="btnAgain">🔁 Nouveau tournoi</button>
+  </div>
+  <h2 style="text-align:center">Tous les duels</h2>
+  <div class="hist" id="hist"></div>
+ </section>
+</div>
+
+<div class="modal hidden" id="castModal"><div class="box">
+ <h3>📺 Jouer sur la TV avec l'iPhone</h3>
+ <ol>
+  <li><b>Apple TV / TV AirPlay</b> (Samsung, LG, Sony…) : ouvre le Centre de contrôle → <b>Recopie de l'écran</b> → choisis ta TV. Tourne l'iPhone <b>à l'horizontale</b> : les deux tubes s'affichent côte à côte, mode « Dans la page ».</li>
+  <li><b>Chromecast / Google TV</b> : choisis le mode <b>« Appli YouTube »</b>. Le bouton ▶ ouvre le clip dans l'appli YouTube → touche l'icône Cast en haut → la TV joue le clip. Reviens sur Safari pour voter.</li>
+  <li>Astuce : ajoute le site à l'écran d'accueil (Partager → « Sur l'écran d'accueil ») pour l'ouvrir en plein écran.</li>
+ </ol>
+ <button class="go" id="castClose" style="margin-top:12px">C'est parti</button>
+</div></div>
+
+<script src="data/embedded_data.js"></script>
+<script>
+const CACHE_KEY='duel-v1';
+const D=window.DUEL_DATA, LS='duelMusical.state', $=id=>document.getElementById(id);
+const ROUND_NAMES={64:'Trente-deuxièmes',32:'Seizièmes de finale',16:'Huitièmes de finale',8:'Quarts de finale',4:'Demi-finales',2:'Finale'};
+const PACKS=[...D.packs,{id:'all',name:'Tout mélangé',count:D.songs.length}];
+let cfg={pack:'90',size:16,play:'inline'}, S=null;
+
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function pool(p){return D.songs.filter(s=>p==='all'||s.pack===p)}
+function thumb(s){return `https://i.ytimg.com/vi/${s.yt}/hqdefault.jpg`}
+function ytUrl(s){return `https://www.youtube.com/watch?v=${s.yt}`}
+function esc(t){return String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function save(){localStorage.setItem(LS,JSON.stringify({S,cfg}))}
+function show(v){['vHome','vDuel','vEnd'].forEach(x=>$(x).classList.toggle('hidden',x!==v));$('btnHome').classList.toggle('hidden',v==='vHome');scrollTo(0,0)}
+function buzz(ms=15){navigator.vibrate&&navigator.vibrate(ms)}
+
+/* ---- Accueil ---- */
+function renderHome(){
+ $('packs').innerHTML=PACKS.map(p=>`<button class="chip ${p.id===cfg.pack?'on':''}" data-p="${p.id}">${esc(p.name)}<small>${p.count} clips</small></button>`).join('');
+ const max=pool(cfg.pack).length; if(cfg.size>max)cfg.size=[64,32,16,8].find(n=>n<=max);
+ $('sizes').innerHTML=[8,16,32,64].map(n=>`<button class="chip ${n===cfg.size?'on':''}" data-n="${n}" ${n>max?'disabled':''}>${n} tubes<small>${Math.log2(n)} tours · ~${Math.round((n-1)*1.5)} min</small></button>`).join('');
+ document.querySelectorAll('#playModes .chip').forEach(b=>b.classList.toggle('on',b.dataset.m===cfg.play));
+ const saved=JSON.parse(localStorage.getItem(LS)||'null');
+ $('btnResume').classList.toggle('hidden',!(saved&&saved.S&&!saved.S.done));
+}
+$('packs').onclick=e=>{const b=e.target.closest('[data-p]');if(b){cfg.pack=b.dataset.p;buzz();renderHome()}};
+$('sizes').onclick=e=>{const b=e.target.closest('[data-n]');if(b&&!b.disabled){cfg.size=+b.dataset.n;buzz();renderHome()}};
+$('playModes').onclick=e=>{const b=e.target.closest('[data-m]');if(b){cfg.play=b.dataset.m;buzz();renderHome();if(S)save()}};
+
+function start(){
+ const songs=shuffle(pool(cfg.pack)).slice(0,cfg.size).map(s=>s.yt);
+ S={size:cfg.size,round:songs,next:[],i:0,hist:[],out:{},done:false};
+ save();renderDuel();show('vDuel');
+}
+$('btnStart').onclick=start;
+$('btnResume').onclick=()=>{const s=JSON.parse(localStorage.getItem(LS));S=s.S;cfg=s.cfg;renderDuel();show('vDuel')};
+
+/* ---- Duel ---- */
+const byId=id=>D.songs.find(s=>s.yt===id);
+function card(s,side){
+ const media=cfg.play==='inline'
+  ?`<div class="thumb" style="background-image:url(${thumb(s)})" data-yt="${s.yt}"><div class="play"><span>▶</span></div></div>`
+  :`<a class="thumb" style="background-image:url(${thumb(s)})" href="${ytUrl(s)}" target="_blank" rel="noopener"><div class="play"><span>▶</span></div></a>`;
+ return `<div class="song ${side}" data-side="${side}">${media}
+  <div class="meta"><div class="t">${esc(s.title)}</div><div class="ar">${esc(s.artist)}</div><span class="y">${s.year}</span></div>
+  <div class="acts">${cfg.play==='inline'?`<button data-load="${s.yt}">▶ Écouter</button>`:''}<a href="${ytUrl(s)}" target="_blank" rel="noopener">📱 YouTube</a></div>
+  <button class="vote" data-vote="${side}">👑 Je garde celui-là</button></div>`;
+}
+function renderDuel(){
+ const n=S.round.length, a=byId(S.round[S.i*2]), b=byId(S.round[S.i*2+1]);
+ $('roundName').innerHTML=`<small>Tour</small>${ROUND_NAMES[n]||n+' tubes'}`;
+ $('matchNo').innerHTML=`<small>Duel</small>${S.i+1} / ${n/2}`;
+ const total=S.size-1, played=S.hist.length; $('prog').style.width=(played/total*100)+'%';
+ $('arena').innerHTML=card(a,'A')+'<div class="vs">VS</div>'+card(b,'B');
+ $('btnUndo').disabled=!S.hist.length; $('btnUndo').style.opacity=S.hist.length?1:.4;
+}
+function loadInline(id){
+ document.querySelectorAll('.thumb iframe').forEach(f=>f.remove());
+ const t=document.querySelector(`.thumb[data-yt="${id}"]`); if(!t)return;
+ t.insertAdjacentHTML('beforeend',`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`);
+}
+$('arena').onclick=e=>{
+ const l=e.target.closest('[data-load]')||e.target.closest('.thumb[data-yt]');
+ if(l){buzz();loadInline(l.dataset.load||l.dataset.yt);return}
+ const v=e.target.closest('[data-vote]'); if(v)vote(v.dataset.vote);
+};
+let busy=false;
+function vote(side){
+ if(busy)return;busy=true;buzz(30);
+ const a=S.round[S.i*2],b=S.round[S.i*2+1],w=side==='A'?a:b,l=side==='A'?b:a;
+ document.querySelector(`.song.${side}`).classList.add('win');
+ document.querySelector(`.song.${side==='A'?'B':'A'}`).classList.add('lose');
+ setTimeout(()=>{
+  S.hist.push({n:S.round.length,w,l,prev:{round:S.round.slice(),next:S.next.slice(),i:S.i}});
+  S.out[l]=S.round.length; S.next.push(w); S.i++;
+  if(S.i*2>=S.round.length){
+   if(S.next.length===1){S.done=true;S.champ=w;save();renderEnd();show('vEnd');busy=false;return}
+   S.round=S.next;S.next=[];S.i=0;
+  }
+  save();renderDuel();busy=false;
+ },550);
+}
+$('btnUndo').onclick=()=>{const h=S.hist.pop();if(!h)return;Object.assign(S,h.prev);delete S.out[h.l];S.done=false;save();renderDuel();buzz()};
+$('btnRandom').onclick=()=>{const s=Math.random()<.5?'A':'B';const el=document.querySelector(`.song.${s} .vote`);el.textContent='🎲 Le sort a choisi !';setTimeout(()=>vote(s),600)};
+
+/* ---- Fin ---- */
+function rankLabel(n){return n===2?'🥈':n===4?'🥉':n===8?'Top 8':'Top '+n}
+function renderEnd(){
+ const c=byId(S.champ);
+ $('champ').innerHTML=`<div class="crown">👑</div><div class="round"><small>Tube de la soirée</small>${esc(c.title)}</div>
+  <div class="card"><div class="thumb" style="background-image:url(${thumb(c)})" data-yt="${c.yt}"><div class="play"><span>▶</span></div></div>
+  <div class="meta" style="padding-bottom:14px"><div class="t">${esc(c.title)}</div><div class="ar">${esc(c.artist)} · ${c.year}</div></div></div>`;
+ $('champ').querySelector('.thumb').onclick=e=>{const t=e.currentTarget;t.insertAdjacentHTML('beforeend',`<iframe src="https://www.youtube-nocookie.com/embed/${c.yt}?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`)};
+ const ranked=Object.entries(S.out).sort((a,b)=>a[1]-b[1]).filter(([,n])=>n<=8);
+ $('podium').innerHTML=ranked.map(([id,n])=>{const s=byId(id);return `<a class="row" href="${ytUrl(s)}" target="_blank" rel="noopener"><span class="rk">${rankLabel(n)}</span><img src="${thumb(s)}" alt=""><span class="tx"><b>${esc(s.title)}</b><span>${esc(s.artist)} · ${s.year}</span></span></a>`}).join('');
+ $('hist').innerHTML=S.hist.slice().reverse().map(h=>{const w=byId(h.w),l=byId(h.l);return `<div><span style="color:var(--mut)">${ROUND_NAMES[h.n]||''}</span> — <b>${esc(w.artist)} · ${esc(w.title)}</b> bat ${esc(l.artist)} · ${esc(l.title)}</div>`}).join('');
+ confetti();
+}
+function confetti(){const cs=['#ff3d8b','#29d3ff','#ffd23f','#a43dff','#fff'];for(let i=0;i<90;i++){const d=document.createElement('div');d.className='confetti';d.style.left=Math.random()*100+'vw';d.style.background=cs[i%5];d.style.animationDuration=2+Math.random()*2.5+'s';d.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),5500)}}
+$('btnShare').onclick=async()=>{
+ const c=byId(S.champ);const top=Object.entries(S.out).sort((a,b)=>a[1]-b[1]).filter(([,n])=>n<=4).map(([id,n])=>`${rankLabel(n)} ${byId(id).artist} – ${byId(id).title}`);
+ const txt=`🎤 Duel Musical — notre tube de la soirée :\n👑 ${c.artist} – ${c.title} (${c.year})\n${top.join('\n')}\n${location.href.split('#')[0]}`;
+ try{if(navigator.share)await navigator.share({text:txt});else{await navigator.clipboard.writeText(txt);alert('Classement copié !')}}catch(e){}
+};
+$('btnAgain').onclick=()=>{show('vHome');renderHome()};
+$('btnHome').onclick=()=>{document.querySelectorAll('.thumb iframe').forEach(f=>f.remove());show('vHome');renderHome()};
+$('btnCast').onclick=()=>$('castModal').classList.remove('hidden');
+$('castClose').onclick=()=>$('castModal').classList.add('hidden');
+$('castModal').onclick=e=>{if(e.target.id==='castModal')$('castModal').classList.add('hidden')};
+
+/* ---- Pull-to-refresh (touch + souris) ---- */
+(function(){let y0=null,dy=0;const p=$('ptr');
+ const down=y=>{if(scrollY<=0&&!document.querySelector('.modal:not(.hidden)'))y0=y};
+ const move=y=>{if(y0===null)return;dy=y-y0;if(dy>0){p.style.transform=`translate(-50%,${Math.min(dy,90)-60}px)`;p.textContent=dy>80?'↻ Relâcher pour actualiser':'↓ Tirer pour actualiser'}};
+ const up=()=>{if(y0===null)return;if(dy>80){buzz(25);location.reload()}p.style.transform='translate(-50%,-60px)';y0=null;dy=0};
+ addEventListener('touchstart',e=>down(e.touches[0].clientY),{passive:true});
+ addEventListener('touchmove',e=>move(e.touches[0].clientY),{passive:true});
+ addEventListener('touchend',up);
+ addEventListener('mousedown',e=>{if(!e.target.closest('button,a,iframe'))down(e.clientY)});
+ addEventListener('mousemove',e=>move(e.clientY));addEventListener('mouseup',up);
+})();
+
+/* ---- Init ---- */
+(function(){const s=JSON.parse(localStorage.getItem(LS)||'null');if(s&&s.cfg)cfg=Object.assign(cfg,s.cfg);
+ if(s&&s.S&&s.S.done){S=s.S}
+ renderHome();
+ if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js?v='+CACHE_KEY);
+})();
+</script>
+</body>
+</html>
