@@ -15,7 +15,7 @@
 :root{--bg:#14051f;--card:#22103a;--line:#3b2160;--txt:#fbf6ff;--mut:#b9a6d3;--a:#ff3d8b;--b:#29d3ff;--gold:#ffd23f;
  --sl:env(safe-area-inset-left);--sr:env(safe-area-inset-right);--st:env(safe-area-inset-top);--sb:env(safe-area-inset-bottom)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;overscroll-behavior-y:contain;touch-action:manipulation;-webkit-text-size-adjust:100%}
+html,body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;touch-action:manipulation;-webkit-text-size-adjust:100%}
 body{min-height:100dvh;background:radial-gradient(ellipse at 15% 0%,#4a1170 0%,transparent 55%),radial-gradient(ellipse at 90% 100%,#0b3b63 0%,transparent 55%),var(--bg);background-attachment:fixed}
 button,input{font:inherit;color:inherit}
 button{border:0;cursor:pointer;touch-action:manipulation;background:none}
@@ -107,7 +107,9 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:var(--mut)
 .modal{position:fixed;inset:0;background:#000b;display:flex;align-items:center;justify-content:center;padding:18px;z-index:90}
 .modal .box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;max-width:560px;width:100%;max-height:88dvh;overflow:auto;line-height:1.45}
 .modal h3{margin:0 0 8px}.modal li{margin-bottom:8px}
-#ptr{position:fixed;top:0;left:50%;transform:translate(-50%,-60px);background:var(--card);border:1px solid var(--line);border-radius:30px;padding:8px 16px;font-size:14px;z-index:60;transition:transform .2s}
+#ptr{position:fixed;top:0;left:50%;width:36px;height:36px;margin-left:-18px;display:grid;place-items:center;transform:translateY(-60px);opacity:0;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:50%;z-index:60;transition:transform .2s,opacity .2s}
+#ptr.spin svg{animation:ptrspin .8s linear infinite}@keyframes ptrspin{to{transform:rotate(360deg)}}
+@media (hover:none) and (pointer:coarse){html,body{overscroll-behavior-y:contain}}
 .confetti{position:fixed;top:-20px;width:10px;height:16px;z-index:40;pointer-events:none;animation:fall linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
 
@@ -166,7 +168,7 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:var(--mut)
 </style>
 </head>
 <body>
-<div id="ptr">↻ Relâcher pour actualiser</div>
+<div id="ptr" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></div>
 <div class="wrap">
  <header>
   <img src="assets/icon.svg" alt="">
@@ -255,7 +257,7 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:var(--mut)
 
 <script src="data/embedded_data.js"></script>
 <script>
-const CACHE_KEY='duel-v3';
+const CACHE_KEY='duel-v4';
 const D=window.DUEL_DATA, LS='duelMusical.state', LSP='duelMusical.players', $=id=>document.getElementById(id);
 const ROUND_NAMES={128:'64es de finale',64:'32es de finale',32:'16es de finale',16:'8es de finale',8:'Quarts de finale',4:'Demi-finales',2:'Finale'};
 const PCOL=['#ff3d8b','#29d3ff','#ffd23f','#7cff6b','#ff8a3d','#b57bff','#ff6b6b','#3dffd0','#f0f','#9fd0ff','#ffb3d9','#c9ff3d'];
@@ -423,8 +425,8 @@ $('castModal').onclick=e=>{if(e.target.id==='castModal')$('castModal').classList
 (function(){let y0=null,dy=0;const p=$('ptr');
  const blocked=()=>!!document.querySelector('.modal:not(.hidden)')||!$('player').classList.contains('hidden');
  const down=y=>{if(scrollY<=0&&!blocked())y0=y};
- const move=y=>{if(y0===null)return;dy=y-y0;if(dy>0){p.style.transform=`translate(-50%,${Math.min(dy,90)-60}px)`;p.textContent=dy>80?'↻ Relâcher pour actualiser':'↓ Tirer pour actualiser'}};
- const up=()=>{if(y0===null)return;if(dy>80){buzz(25);location.reload()}p.style.transform='translate(-50%,-60px)';y0=null;dy=0};
+ const move=y=>{if(y0===null)return;dy=y-y0;if(dy>0){const k=Math.min(dy,90);p.style.opacity=k/90;p.style.transform=`translateY(${k-60}px) rotate(${dy*3}deg)`}};
+ const up=()=>{if(y0===null)return;if(dy>80){buzz(25);p.classList.add('spin');location.reload()}else{p.style.opacity=0;p.style.transform='translateY(-60px)'}y0=null;dy=0};
  addEventListener('touchstart',e=>down(e.touches[0].clientY),{passive:true});
  addEventListener('touchmove',e=>move(e.touches[0].clientY),{passive:true});
  addEventListener('touchend',up);
