@@ -257,7 +257,7 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:var(--mut)
 
 <script src="data/embedded_data.js"></script>
 <script>
-const CACHE_KEY='duel-v4';
+const CACHE_KEY='duel-v5';
 const D=window.DUEL_DATA, LS='duelMusical.state', LSP='duelMusical.players', $=id=>document.getElementById(id);
 const ROUND_NAMES={128:'64es de finale',64:'32es de finale',32:'16es de finale',16:'8es de finale',8:'Quarts de finale',4:'Demi-finales',2:'Finale'};
 const PCOL=['#ff3d8b','#29d3ff','#ffd23f','#7cff6b','#ff8a3d','#b57bff','#ff6b6b','#3dffd0','#f0f','#9fd0ff','#ffb3d9','#c9ff3d'];
@@ -342,11 +342,13 @@ $('arena').onclick=e=>{
  const k=e.target.closest('[data-keep]'); if(k){decide(k.dataset.keep);return}
  if(e.target.closest('#btnOk')){
   const a=Object.values(cur).filter(v=>v==='A').length,b=Object.values(cur).filter(v=>v==='B').length;
-  if(a===b){const s=Math.random()<.5?'A':'B';toast(`Égalité ${a}–${b} ! 🎲 Le sort choisit…`,1300);setTimeout(()=>decide(s),900)}
+  if(a===b)sort(`Égalité ${a}–${b} ! 🎲 Le sort choisit…`,1300,900);
   else decide(a>b?'A':'B');
  }
 };
-let busy=false;
+let busy=false,tirage=false;
+// Tirage au sort : un second appui pendant l'attente ne doit pas décider aussi le duel suivant
+function sort(msg,ms,delai){if(busy||tirage)return;tirage=true;const d=S,h=S.hist.length,s=Math.random()<.5?'A':'B';toast(msg,ms);setTimeout(()=>{tirage=false;if(S===d&&S.hist.length===h&&!$('vDuel').classList.contains('hidden'))decide(s)},delai)}
 function decide(side){
  if(busy)return;busy=true;buzz(30);closePlayer();
  const a=S.round[S.i*2],b=S.round[S.i*2+1],w=side==='A'?a:b,l=side==='A'?b:a;
@@ -366,7 +368,7 @@ function decide(side){
 $('btnUndo').onclick=()=>{const h=S.hist.pop();if(!h)return;Object.assign(S,h.prev);delete S.out[h.l];S.done=false;
  cur={};Object.entries(h.votes||{}).forEach(([i,ok])=>{const wSide=h.prev.round[h.prev.i*2]===h.w?'A':'B';cur[i]=ok?wSide:(wSide==='A'?'B':'A')});
  save();renderDuel();buzz()};
-$('btnRandom').onclick=()=>{const s=Math.random()<.5?'A':'B';toast('🎲 Le sort a choisi !',900);setTimeout(()=>decide(s),700)};
+$('btnRandom').onclick=()=>sort('🎲 Le sort a choisi !',900,700);
 
 /* ===== Lecteur plein écran ===== */
 function openPlayer(id){
